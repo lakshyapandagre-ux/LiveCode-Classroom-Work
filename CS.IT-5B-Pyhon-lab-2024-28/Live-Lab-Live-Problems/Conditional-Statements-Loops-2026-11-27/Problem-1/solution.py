@@ -3,7 +3,7 @@
 # Category: Live Lab Problems
 # Question: Problem 1 (For loop)
 # Score: 1/1 (4/4 Test Cases Passed)
-# Synced: Friday, November 27, 2026 at 11:23 AM
+# Synced: Friday, November 27, 2026 at 11:24 AM
 
 # Write your Python solution below
 
